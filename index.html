@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio</title>
+
+<!-- fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Butcherman&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- header -->
+<header class="site-header">
+    <div class="left-section">
+        <img src="Devour png.png" alt="Logo" class="logo">
+        <h1 class="scary-font">Sudea's Portfolio</h1>
+    </div>
+    <div class="right-buttons">
+        <a href="https://www.youtube.com/@SuDea-V2" target="_blank">
+            <button class="icon-button"><img src="Youtube.png" class="icon-img"></button>
+        </a>
+        <a href="https://www.twitch.tv/alop1as" target="_blank">
+            <button class="icon-button"><img src="Twitch.png" class="icon-img"></button>
+        </a>
+        <a href="https://www.tiktok.com/@alop1as" target="_blank">
+            <button class="icon-button"><img src="Tiktok.png" class="icon-img"></button>
+        </a>
+    </div>
+</header>
+
+<!-- HERO -->
+<section class="hero-section">
+    <img src="Game Picture.png" alt="Game background">
+    <div class="hero-overlay"></div>
+    <h1 class="scary-font">My projects and skill</h1>
+</section>
+<div class="section-line"></div>
+
+<!-- ABOUT -->
+<section class="about-section fade-in">
+    <img src="Lantern Render.png" alt="Lantern render" class="lantern">
+    <div class="about-content">
+        <h2>About Me</h2>
+        <p>
+            I’m a part-time fish farmer studying aquaculture and a 3D modeling enthusiast.
+            I have <span id="timer"></span> of experience with Blender and am learning other
+            tools like Substance Painter. I aim to expand into game development and
+            programming to create my own projects.
+        </p>
+    </div>
+</section>
+<div class="section-line"></div>
+
+<!-- SCHEDULE -->
+<section class="schedule-section fade-in">
+    <h2>My Weekly Schedule</h2>
+    <table class="schedule-table">
+        <thead>
+            <tr>
+                <th>Monday</th><th>Tuesday</th><th>Wednesday</th>
+                <th>Thursday</th><th>Friday</th><th>Saturday</th><th>Sunday</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td class="status-x">×</td>
+                <td class="status-x">×</td>
+                <td class="status-check">✓</td>
+                <td class="status-check">✓</td>
+                <td class="status-check">✓</td>
+                <td class="status-check">✓</td>
+                <td class="status-slash">/</td>
+            </tr>
+        </tbody>
+    </table>
+</section>
+<div class="section-line"></div>
+
+<!-- 3D MODEL SHOWCASE -->
+<section class="projects-section fade-in">
+    <h2>3D Model Showcase</h2>
+
+    <div class="folders-grid">
+
+        <!-- PROPS -->
+        <div class="folder-box" data-folder="props">
+            <img src="Lantern Preview.png" alt="Props">
+            <video src="Lantern vid.mp4" muted loop></video>
+            <h3>Props</h3>
+        </div>
+
+        <!-- CREATURES -->
+        <div class="folder-box" data-folder="creatures">
+            <img src="placeholder3.png" alt="Creatures">
+            <video src="placeholder3.mp4" muted loop></video>
+            <h3>Creatures</h3>
+        </div>
+
+        <!-- STRUCTURES -->
+        <div class="folder-box" data-folder="structures">
+            <img src="placeholder4.png" alt="Structures">
+            <video src="placeholder4.mp4" muted loop></video>
+            <h3>Structures</h3>
+        </div>
+
+        <!-- ENVIRONMENT -->
+        <div class="folder-box" data-folder="environment">
+            <img src="placeholder5.png" alt="Environment">
+            <video src="placeholder5.mp4" muted loop></video>
+            <h3>Environment</h3>
+        </div>
+
+    </div>
+</section>
+<div class="section-line"></div>
+<!-- POPUP 2X2 VIDEO MODAL -->
+<div class="popup-modal hidden" id="folder-modal">
+    <div class="popup-close">×</div>
+    <div class="popup-content">
+        <!-- JS injects videos here -->
+    </div>
+</div>
+<!-- FULLSCREEN VIDEO VIEWER -->
+<div class="video-fullscreen hidden" id="video-fullscreen">
+    <div class="video-fullscreen-close">×</div>
+    <video id="fullscreen-video" controls autoplay loop></video>
+</div>
+<!-- REVIEWS / TESTIMONIALS -->
+<section class="reviews-section fade-in">
+    <h2>Reviews</h2>
+    <div class="reviews-marquee">
+        <div class="reviews-track">
+            <!-- Review 1 -->
+            <div class="review-card">
+                <div class="review-header">
+                    <span class="reviewer-name">Papa g.</span>
+                    <div class="stars" data-rating="5"></div>
+                </div>
+                <p>"Absolutely amazing work! The models and videos are top-notch, and the portfolio is super interactive."</p>
+            </div>
+
+            <!-- Review 2 -->
+            <div class="review-card">
+                <div class="review-header">
+                    <span class="reviewer-name">Jack Daniels</span>
+                    <div class="stars" data-rating="4"></div>
+                </div>
+                <p>"The 3D showcases are incredible. The hover previews and popup videos make exploring the work so fun!"</p>
+            </div>
+
+            <!-- Review 3 -->
+            <div class="review-card">
+                <div class="review-header">
+                    <span class="reviewer-name">Captain Morgan</span>
+                    <div class="stars" data-rating="5"></div>
+                </div>
+                <p>"Really impressed by the attention to detail and the smooth scrolling design. Great experience overall."</p>
+            </div>
+
+            <!-- Review 4 -->
+            <div class="review-card">
+                <div class="review-header">
+                    <span class="reviewer-name">Huzz</span>
+                    <div class="stars" data-rating="4"></div>
+                </div>
+                <p>"Example paragraph: wow grape website"</p>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- SOCIALS & CONTACT -->
+<div class="section-line"></div>
+<section class="socials-section fade-in">
+    <h2>My Socials</h2>
+    <div class="socials-grid">
+        <!-- YouTube -->
+        <div class="social-card">
+            <a href="https://www.youtube.com/@SuDea-V2" target="_blank">
+                <button class="social-button">
+                    <img src="Youtube.png" class="social-icon">
+                </button>
+            </a>
+            <div class="social-label">YouTube</div>
+        </div>
+
+        <!-- Twitch -->
+        <div class="social-card">
+            <a href="https://www.twitch.tv/alop1as" target="_blank">
+                <button class="social-button">
+                    <img src="Twitch.png" class="social-icon">
+                </button>
+            </a>
+            <div class="social-label">Twitch</div>
+        </div>
+
+        <!-- TikTok -->
+        <div class="social-card">
+            <a href="https://www.tiktok.com/@alop1as" target="_blank">
+                <button class="social-button">
+                    <img src="Tiktok.png" class="social-icon">
+                </button>
+            </a>
+            <div class="social-label">TikTok</div>
+        </div>
+
+        <!-- Discord / Contact -->
+        <div class="social-card">
+            <a href="https://discord.com/users/YOURID" target="_blank">
+                <button class="social-button discord">
+                    <img src="Discord.png" class="social-icon">
+                </button>
+            </a>
+            <div class="social-label">
+    Discord<br><h6>For Contact</h6>
+</div>
+        </div>
+    </div>
+</section>
+<div class="section-line"></div>
+<!-- FOOTER -->
+<footer class="site-footer">
+    <div class="footer-content">
+        <p>© 2026 Sudea. All rights reserved.</p>
+        <p>Designed & Built by Sudea</p>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
